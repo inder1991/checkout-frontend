@@ -1,0 +1,16 @@
+apiVersion: v2
+name: checkout-frontend
+description: checkout-frontend for e-commerce platform
+type: application
+version: 1.0.0
+appVersion: "1.0.0"
+dependencies:
+  - name: microservices-base-chart
+    version: "1.0.0"
+    repository: "file://../../../microservices-base-chart"
+keywords:
+  - ecommerce
+  - microservice
+maintainers:
+  - name: Platform Team
+    email: platform@example.com
